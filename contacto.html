@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="Tu Nombre" />
+  <meta name="description" content="Contacta para crear una web profesional, responsive y accesible. Servicios web, marketing digital y soporte técnico." />
+  <title>Contacto | Diseño web y servicios web</title>
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="./css/estilos.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+  <link rel="icon" type="image/png" href="./png/genfavicon-32.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/open-dyslexic">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Mi Proyecto Web",
+      "url": "https://ernestvp.github.io/",
+      "description": "Diseño web moderno, accesible y responsive. Desarrollo web, servicios web y soporte técnico.",
+      "logo": "https://ernestvp.github.io/logo.png",
+      "sameAs": [
+        "https://www.linkedin.com/",
+        "https://www.instagram.com/"
+      ]
+    }
+  </script>
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "v846tdrz37");
+  </script>
+  <script src="https://t.contentsquare.net/uxa/ad39d5df0ee86.js"></script>
+</head>
+<body>
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+
+  <header class="encabezado" role="banner">
+    <button class="menu-movil" onclick="alternarMenu()" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">☰</button>
+    <nav id="menu" class="menu-navegacion" role="navigation" aria-label="Menú principal">
+      <a href="index.html">Inicio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="contacto.html" class="activo">Contacto</a>
+      <a href="enlaces.html">Enlaces</a>
+    </nav>
+    <div class="accesibilidad" role="region" aria-label="Opciones de accesibilidad">
+      <button id="modo-normal" aria-label="Modo normal">Normal</button>
+      <button id="modo-contraste" aria-label="Modo contraste">Contraste</button>
+      <button id="modo-dislexia" aria-label="Modo dislexia">Dislexia</button>
+    </div>
+  </header>
+
+  <main id="contenido" class="principal" role="main">
+    <section class="quienes-somos">
+      <img src="./img/equipo.jpg" alt="Equipo">
+      <h1>Quiénes somos</h1>
+      <p>Somos un equipo de tecnología.</p>
+    </section>
+
+    <div class="geolocalizacion">
+      <img src="./img/ubicacion.jpg" alt="Mapa">
+      <i class="fa-solid fa-location-dot"></i> Vitoria-Gasteiz | <i class="fa-solid fa-phone"></i> 123 456 789
+    </div>
+
+    <section class="formulario-contacto">
+      <h2>Contacto</h2>
+      <form action="#">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+
+        <label for="correo">Correo:</label>
+        <input type="email" id="correo" name="correo" placeholder="tu@email.com" required />
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí" required></textarea>
+
+        <label class="acepto-privacidad">
+          <input type="checkbox" name="privacidad" required />
+          Acepto la política.
+        </label>
+
+        <button type="submit" class="btn-enviar">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie-pagina" role="contentinfo">
+    <p>© 2025 Mi Proyecto Web</p>
+    <div class="redes-sociales">
+      <a href="https://www.facebook.com" class="red-social" aria-label="facebook"><i class="fa-brands fa-square-facebook"></i></a>
+      <a href="https://www.instagram.com" class="red-social" aria-label="instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.twitter.com" class="red-social" aria-label="twitter"><i class="fa-brands fa-twitter"></i></a>
+    </div>
+  </footer>
+
+  <div id="bannerCookies" class="banner-cookies" role="status" aria-live="polite" aria-label="Aviso de cookies">
+    <span><i class="fa-solid fa-cookie"></i> Usamos cookies para mejorar tu experiencia. 
+    <a href="#">Política de cookies</a></span>
+    <button onclick="aceptarCookies()" aria-label="Aceptar cookies">Aceptar</button>
+  </div>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
+
+
