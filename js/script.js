@@ -13,23 +13,6 @@ window.addEventListener('load', () => {
   }
 });
 
-function alternarMenu() {
-  const nav = document.querySelector('.menu-navegacion');
-  const boton = document.querySelector('.menu-movil');
-
-  if (!nav || !boton) return;
-
-  if (nav.style.display === 'flex') {
-    nav.style.display = 'none';
-    boton.setAttribute('aria-expanded', 'false');
-    boton.setAttribute('aria-label', 'Abrir menú');
-  } else {
-    nav.style.display = 'flex';
-    boton.setAttribute('aria-expanded', 'true');
-    boton.setAttribute('aria-label', 'Cerrar menú');
-  }
-}
-
 const modoNormal = document.getElementById('modo-normal');
 const modoContraste = document.getElementById('modo-contraste');
 const modoDislexia = document.getElementById('modo-dislexia');
@@ -51,13 +34,20 @@ if (modoNormal && modoContraste && modoDislexia) {
   });
 }
 
-const enlaces = document.querySelectorAll('.menu-navegacion a');
-const ruta = window.location.pathname;
-
-enlaces.forEach((enlace) => {
-  if (ruta.endsWith(enlace.getAttribute('href'))) {
-    enlace.classList.add('activo');
-  } else {
-    enlace.classList.remove('activo');
-  }
+/* Activar clase para contraste y dislexia */
+document.addEventListener('DOMContentLoaded', () => {
+  const style = document.createElement('style');
+  style.innerHTML = `
+    body.contraste {
+      background: #000 !important;
+      color: #fff !important;
+    }
+    body.contraste .navbar {
+      background: #111 !important;
+    }
+    body.dislexia {
+      font-family: 'OpenDyslexic', sans-serif !important;
+    }
+  `;
+  document.head.appendChild(style);
 });

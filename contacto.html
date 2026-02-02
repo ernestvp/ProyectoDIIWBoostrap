@@ -6,104 +6,122 @@
   <meta name="author" content="Tu Nombre" />
   <meta name="description" content="Contacta para crear una web profesional, responsive y accesible. Servicios web, marketing digital y soporte técnico." />
   <title>Contacto | Diseño web y servicios web</title>
+
   <link rel="icon" href="favicon.ico" />
-  <link rel="stylesheet" href="./css/estilos.css" />
-  <link rel="stylesheet" href="./css/responsive.css" />
   <link rel="icon" type="image/png" href="./png/genfavicon-32.png">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/open-dyslexic">
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Mi Proyecto Web",
-      "url": "https://ernestvp.github.io/",
-      "description": "Diseño web moderno, accesible y responsive. Desarrollo web, servicios web y soporte técnico.",
-      "logo": "https://ernestvp.github.io/logo.png",
-      "sameAs": [
-        "https://www.linkedin.com/",
-        "https://www.instagram.com/"
-      ]
-    }
-  </script>
-  <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "v846tdrz37");
-  </script>
-  <script src="https://t.contentsquare.net/uxa/ad39d5df0ee86.js"></script>
 </head>
 <body>
-  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+  <a href="#contenido" class="visually-hidden-focusable">Saltar al contenido</a>
 
-  <header class="encabezado" role="banner">
-    <button class="menu-movil" onclick="alternarMenu()" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">☰</button>
-    <nav id="menu" class="menu-navegacion" role="navigation" aria-label="Menú principal">
-      <a href="index.html">Inicio</a>
-      <a href="servicios.html">Servicios</a>
-      <a href="contacto.html" class="activo">Contacto</a>
-      <a href="enlaces.html">Enlaces</a>
-    </nav>
-    <div class="accesibilidad" role="region" aria-label="Opciones de accesibilidad">
-      <button id="modo-normal" aria-label="Modo normal">Normal</button>
-      <button id="modo-contraste" aria-label="Modo contraste">Contraste</button>
-      <button id="modo-dislexia" aria-label="Modo dislexia">Dislexia</button>
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background: #005f73;">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Mi Proyecto Web</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="enlaces.html">Enlaces</a></li>
+        </ul>
+
+        <div class="d-flex gap-2 ms-lg-4">
+          <button class="btn btn-light btn-sm" id="modo-normal">Normal</button>
+          <button class="btn btn-light btn-sm" id="modo-contraste">Contraste</button>
+          <button class="btn btn-light btn-sm" id="modo-dislexia">Dislexia</button>
+        </div>
+      </div>
     </div>
-  </header>
+  </nav>
 
-  <main id="contenido" class="principal" role="main">
-    <section class="quienes-somos">
-      <img src="./img/equipo.jpg" alt="Equipo">
-      <h1>Quiénes somos</h1>
-      <p>Somos un equipo de tecnología.</p>
+  <main id="contenido" class="container py-5">
+    <section class="text-center mb-4">
+      <img src="./img/equipo.jpg" class="img-fluid rounded" alt="Equipo" style="max-width: 700px;">
+      <h1 class="mt-4" style="color:#005f73;">Quiénes somos</h1>
+      <p class="text-muted">Somos un equipo de tecnología.</p>
     </section>
 
-    <div class="geolocalizacion">
-      <img src="./img/ubicacion.jpg" alt="Mapa">
-      <i class="fa-solid fa-location-dot"></i> Vitoria-Gasteiz | <i class="fa-solid fa-phone"></i> 123 456 789
-    </div>
+    <section class="text-center mb-5">
+      <div class="card mx-auto shadow" style="max-width: 700px;">
+        <div class="card-body">
+          <p class="mb-0">
+            <i class="fa-solid fa-location-dot"></i> Vitoria-Gasteiz
+            <span class="mx-2">|</span>
+            <i class="fa-solid fa-phone"></i> 123 456 789
+          </p>
+        </div>
+      </div>
+    </section>
 
-    <section class="formulario-contacto">
-      <h2>Contacto</h2>
-      <form action="#">
-        <label for="nombre">Nombre:</label>
-        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+    <section class="mb-5">
+      <h2 class="text-center mb-4" style="color:#0a9396;">Contacto</h2>
 
-        <label for="correo">Correo:</label>
-        <input type="email" id="correo" name="correo" placeholder="tu@email.com" required />
+      <form class="mx-auto" style="max-width: 500px;">
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input type="text" class="form-control" id="nombre" required placeholder="Tu nombre">
+        </div>
 
-        <label for="mensaje">Mensaje:</label>
-        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí" required></textarea>
+        <div class="mb-3">
+          <label for="correo" class="form-label">Correo</label>
+          <input type="email" class="form-control" id="correo" required placeholder="tu@email.com">
+        </div>
 
-        <label class="acepto-privacidad">
-          <input type="checkbox" name="privacidad" required />
-          Acepto la política.
-        </label>
+        <div class="mb-3">
+          <label for="mensaje" class="form-label">Mensaje</label>
+          <textarea class="form-control" id="mensaje" rows="5" required placeholder="Escribe aquí"></textarea>
+        </div>
 
-        <button type="submit" class="btn-enviar">Enviar</button>
+        <div class="form-check mb-3">
+          <input class="form-check-input" type="checkbox" id="privacidad" required>
+          <label class="form-check-label" for="privacidad">
+            Acepto la política.
+          </label>
+        </div>
+
+        <button class="btn btn-primary w-100" type="submit">Enviar</button>
       </form>
     </section>
   </main>
 
-  <footer class="pie-pagina" role="contentinfo">
-    <p>© 2025 Mi Proyecto Web</p>
-    <div class="redes-sociales">
-      <a href="https://www.facebook.com" class="red-social" aria-label="facebook"><i class="fa-brands fa-square-facebook"></i></a>
-      <a href="https://www.instagram.com" class="red-social" aria-label="instagram"><i class="fa-brands fa-instagram"></i></a>
-      <a href="https://www.twitter.com" class="red-social" aria-label="twitter"><i class="fa-brands fa-twitter"></i></a>
+  <footer class="py-4" style="background:#005f73;">
+    <div class="container text-center text-white">
+      <p class="mb-2">© 2025 Mi Proyecto Web</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="https://www.facebook.com" class="text-white fs-4" aria-label="facebook">
+          <i class="fa-brands fa-square-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com" class="text-white fs-4" aria-label="instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://www.twitter.com" class="text-white fs-4" aria-label="twitter">
+          <i class="fa-brands fa-twitter"></i>
+        </a>
+      </div>
     </div>
   </footer>
 
-  <div id="bannerCookies" class="banner-cookies" role="status" aria-live="polite" aria-label="Aviso de cookies">
-    <span><i class="fa-solid fa-cookie"></i> Usamos cookies para mejorar tu experiencia. 
-    <a href="#">Política de cookies</a></span>
-    <button onclick="aceptarCookies()" aria-label="Aceptar cookies">Aceptar</button>
+  <div id="bannerCookies"
+    class="position-fixed bottom-0 start-0 end-0 bg-dark text-white p-3 d-flex justify-content-center align-items-center gap-3 flex-wrap">
+    <span>
+      <i class="fa-solid fa-cookie"></i>
+      Usamos cookies para mejorar tu experiencia.
+      <a href="#" class="text-warning">Política de cookies</a>
+    </span>
+    <button class="btn btn-warning" onclick="aceptarCookies()">Aceptar</button>
   </div>
 
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
   <script src="./js/script.js"></script>
 </body>
 </html>
-
-
